@@ -12,3 +12,6 @@ The project was created to establish the client's online presence and showcase t
 
 **Project type:** Client project  
 **Live demo:** https://portfolio-project-kpzr.onrender.com/
+
+
+<img width="2852" height="1594" alt="image" src="https://github.com/user-attachments/assets/adf5a145-c117-4ec0-8a21-b918e5fa98b4" />
