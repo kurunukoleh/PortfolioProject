@@ -1,17 +1,18 @@
 ### [PortfolioProject](https://portfolio-project-kpzr.onrender.com/)
-A website developed for a real client — an architectural design bureau.
+A test version of a portfolio website developed for a real client — an architect.
 
-The project was created to establish the client's online presence and showcase the bureau's work to potential customers.
+The project is intended to present the architect's professional work, showcase selected architectural projects, and provide potential clients with information and contact details.
 
 **Main features:**
-- Presentation of the architectural bureau
-- Portfolio gallery showcasing example projects
+- Architect's professional portfolio
+- Gallery showcasing architectural projects
+- Presentation of the architect and their work
 - Contact information for potential clients
-- Calls to action encouraging visitors to request a project
-- Deployment using Render
+- Website preview deployed using Render
 
-**Project type:** Client project  
-**Live demo:** https://portfolio-project-kpzr.onrender.com/
+**Project type:** Real client project  
+**Status:** Test version / Preview  
+**Live preview:** https://portfolio-project-kpzr.onrender.com/
 
 
 <img width="2852" height="1594" alt="image" src="https://github.com/user-attachments/assets/adf5a145-c117-4ec0-8a21-b918e5fa98b4" />
